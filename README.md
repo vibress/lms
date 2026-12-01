@@ -2,7 +2,7 @@
 
 **Status: domain foundation + provisional external ESM free-course pilot; NOT PRODUCTION READY.** [RFC approval](docs/RFC_APPROVAL.md).  
 **Design baseline:** 2026-10-19.  
-**Repository:** private and independently versioned from [Vibress core](https://github.com/AbdullahZaher/vibress).  
+**Repository:** public and independently versioned from [Vibress core](https://github.com/vibress/vibress).  
 **Proposed product:** self-hostable, publication-aware learning management extension, with Arabic/RTL and English support, inspired by the capability class of commercial WordPress LMS products. This is not affiliated with Tutor LMS.
 
 > **Important:** Vibress `main` currently has a trusted bundled-plugin SDK/host, but **does not yet** install and run independent external packages, register plugin-owned routes/UI or execute plugin-owned migrations. All extension interface examples in this repository are **proposals**, not working current APIs. Do not ship the LMS until the host compatibility and security gates are implemented and independently verified.
@@ -83,9 +83,9 @@ Allow a Vibress publication to create courses/lessons, enroll learners using exi
 | [Test and release strategy](docs/TEST_RELEASE.md) | Automated matrix, upgrade paths and release checklist |
 | [ADR 0001](docs/adr/0001-extension-boundary.md) | Trusted extension boundary and rejected alternatives |
 
-Core platform architecture **accepted for implementation on a separate docs branch (not merged or shipped)**: [Plugin platform architecture](https://github.com/AbdullahZaher/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-architecture.md), [contracts](https://github.com/AbdullahZaher/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-contracts.md), and [roadmap](https://github.com/AbdullahZaher/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-roadmap.md). These are draft links, not yet stable merged specifications.
+Core platform architecture **accepted for implementation on a separate docs branch (not merged or shipped)**: [Plugin platform architecture](https://github.com/vibress/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-architecture.md), [contracts](https://github.com/vibress/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-contracts.md), and [roadmap](https://github.com/vibress/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-roadmap.md). These are draft links, not yet stable merged specifications.
 
-The planned [Vibress typed storage/runtime validation contract](https://github.com/AbdullahZaher/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-storage-contract.md) is a proposed public SDK design, **not a callable API**. Studio course navigation uses registered `adminViewId`, not public course URLs. Trusted in-process code is not isolated against fatal crashes; a production hard-isolation promise needs a supervised process/container design.
+The planned [Vibress typed storage/runtime validation contract](https://github.com/vibress/vibress/blob/docs/external-plugin-platform-plan-20261019/docs/08-plugins/external-extensions-storage-contract.md) is a proposed public SDK design, **not a callable API**. Studio course navigation uses registered `adminViewId`, not public course URLs. Trusted in-process code is not isolated against fatal crashes; a production hard-isolation promise needs a supervised process/container design.
 
 ## Intended milestones
 
